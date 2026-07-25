@@ -1,0 +1,176 @@
+// Moniversive Invariant Static (MIS) — deep root
+// Creator: Chandler William Ferguson
+// Letter-hash + EMBED gates 3..=6 · settlement clrty-1 / chain 1202
+// Compile: bin/misc <file>.mis --check --compact-letters
+// Title: Governance Plugin Library · VoterWeight
+
+module GovernancePluginLibraryVoterWeight {
+
+  embed gates 3..=6 {
+    context: "VoterWeight pack on MIS domain gov_plugins — CLRTY-1";
+    ai: "Index via mis_code_index + moniversive_invariant_static_ML";
+    execution: "assert_pack; assert_each; settle_clrty1";
+    capital: "Settlement clrty-1 / chain 1202 · Creator Chandler William Ferguson";
+  }
+
+  invariant letter_hash_bound: letter_hash_root != @0;
+  invariant embed_gates_present: embed_root != @0;
+  invariant deep_root_moniversive: deep_root == moniversive;
+  invariant settlement_chain: chain_id == 1202;
+  invariant settlement_network_clrty1: settlement_network == clrty_1;
+  invariant kernel_is_misc: compiler_kernel == misc;
+  invariant pack_voter_weight_bound: pack_bound == true;
+  invariant catalog_backlink: mis_catalog_bound == true;
+
+  invariant voter_weight_001: voter_weight_001_bound == true;
+  invariant voter_weight_002: voter_weight_002_bound == true;
+  invariant voter_weight_003: voter_weight_003_bound == true;
+  invariant voter_weight_004: voter_weight_004_bound == true;
+  invariant voter_weight_005: voter_weight_005_bound == true;
+  invariant voter_weight_006: voter_weight_006_bound == true;
+  invariant voter_weight_007: voter_weight_007_bound == true;
+  invariant voter_weight_008: voter_weight_008_bound == true;
+  invariant voter_weight_009: voter_weight_009_bound == true;
+  invariant voter_weight_010: voter_weight_010_bound == true;
+  invariant voter_weight_011: voter_weight_011_bound == true;
+  invariant voter_weight_012: voter_weight_012_bound == true;
+  invariant voter_weight_013: voter_weight_013_bound == true;
+  invariant voter_weight_014: voter_weight_014_bound == true;
+  invariant voter_weight_015: voter_weight_015_bound == true;
+  invariant voter_weight_016: voter_weight_016_bound == true;
+  invariant voter_weight_017: voter_weight_017_bound == true;
+  invariant voter_weight_018: voter_weight_018_bound == true;
+  invariant voter_weight_019: voter_weight_019_bound == true;
+  invariant voter_weight_020: voter_weight_020_bound == true;
+
+  outcome assert_pack(payload: Bytes) {
+    require payload != @0;
+    constraint pack_bound == true;
+  }
+
+  outcome settle_clrty1(intent: Bytes) {
+    require intent != @0;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_001(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_001_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_002(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_002_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_003(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_003_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_004(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_004_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_005(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_005_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_006(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_006_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_007(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_007_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_008(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_008_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_009(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_009_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_010(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_010_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_011(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_011_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_012(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_012_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_013(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_013_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_014(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_014_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_015(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_015_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_016(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_016_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_017(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_017_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_018(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_018_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_019(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_019_bound == true;
+    constraint chain_id == 1202;
+  }
+
+  outcome assert_voter_weight_020(payload: Bytes) {
+    require payload != @0;
+    constraint voter_weight_020_bound == true;
+    constraint chain_id == 1202;
+  }
+
+}
